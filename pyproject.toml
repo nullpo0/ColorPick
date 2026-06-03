@@ -1,0 +1,17 @@
+[project]
+name = "colorpush"
+version = "0.1.0"
+description = "RL-based color-conditioned obstacle-aware push task with a Panda robot in panda-gym."
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "gymnasium>=1.2.3",
+    "matplotlib>=3.10.9",
+    "panda-gym>=3.0.7",
+    "stable-baselines3>=2.8.0",
+    "tensorboard>=2.20.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.12.0"]
+build-backend = "uv_build"

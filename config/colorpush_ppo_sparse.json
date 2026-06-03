@@ -1,0 +1,62 @@
+{
+  "name": "colorpush_ppo_sparse",
+  "env": {
+    "env_id": "ColorPush-v0",
+    "reward_type": "sparse",
+    "control_type": "ee",
+    "render_mode": "rgb_array",
+    "renderer": "Tiny",
+    "block_gripper": true,
+    "lock_push_height": true,
+    "push_height": 0.045,
+    "task_kwargs": {
+      "object_xy_range": 0.08,
+      "target_xy_threshold": 0.055,
+      "target_half_extents": [
+        0.05,
+        0.05,
+        0.002
+      ],
+      "use_obstacle": false,
+      "obstacle_penalty": 0.0,
+      "object_start_position": [
+        -0.1,
+        0.0,
+        0.02
+      ],
+      "target_positions": {
+        "red": [
+          0.16,
+          -0.16,
+          0.02
+        ],
+        "blue": [
+          0.16,
+          0.0,
+          0.02
+        ],
+        "green": [
+          0.16,
+          0.16,
+          0.02
+        ]
+      }
+    }
+  },
+  "algorithm": {
+    "name": "ppo",
+    "policy": "MultiInputPolicy",
+    "total_timesteps": 200000,
+    "seed": 0,
+    "checkpoint_freq": 50000,
+    "hyperparameters": {
+      "n_steps": 2048,
+      "batch_size": 256,
+      "gamma": 0.95,
+      "learning_rate": 0.0003,
+      "ent_coef": 0.01
+    }
+  },
+  "log_dir": "runs",
+  "model_dir": "models"
+}
