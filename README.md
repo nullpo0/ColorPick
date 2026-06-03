@@ -195,3 +195,11 @@ rollout/ep_len_mean
 train/actor_loss
 train/critic_loss
 ```
+
+## Web GUI
+
+웹을 통해 GUI환경에서 조작할 수 있다.
+
+```
+uv run main.py
+```
