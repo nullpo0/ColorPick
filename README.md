@@ -29,6 +29,7 @@ ColorPush/
 ├── setup.sh
 ├── pyproject.toml
 ├── uv.lock
+├── main.py                 # web GUI 실행
 └── README.md
 ```
 
